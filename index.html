@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131a">
+  <title>قالب صفحة لعبة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side ads" aria-label="مساحات إعلانية">
+      <h2 class="side-title">مساحات إعلانية</h2>
+      <div class="ad-list" data-ad-list></div>
+    </aside>
+
+    <div class="mobile-drawers" aria-label="القوائم الجانبية">
+      <details class="drawer">
+        <summary>ألعاب أخرى</summary>
+        <div class="drawer-content">
+          <a class="logo-link" data-logo-link aria-label="الصفحة الرئيسية">
+            <img data-logo alt="شعار الموقع" hidden>
+          </a>
+          <label class="upload-control design-only">
+            اختيار الشعار
+            <input class="upload-input" type="file" accept="image/*" data-upload="logo" aria-label="اختيار صورة الشعار">
+          </label>
+          <div class="game-list" data-game-list></div>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary>إعلانات</summary>
+        <div class="drawer-content"><div class="ad-list" data-mobile-ad-list></div></div>
+      </details>
+    </div>
+
+    <main class="center">
+      <header class="page-header"><h1>عنوان اللعبة أو الموقع</h1></header>
+      <p class="template-status" role="status" aria-live="polite"></p>
+      <section class="game-stage" id="game-stage">
+        <!-- استبدل هذا المثال بحاوية اللعبة الحالية وأدواتها كما هي. -->
+        <div class="game-placeholder">
+          <div>
+            <strong>منطقة المحتوى الحالي</strong>
+            ضع هنا اللعبة وأدواتها الحالية من دون تغيير بنيتها أو قيود أبعادها.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="side games" aria-label="ألعاب أخرى">
+      <h2 class="side-title">ألعاب أخرى</h2>
+      <a class="logo-link" data-logo-link aria-label="الصفحة الرئيسية">
+        <img data-logo alt="شعار الموقع" hidden>
+      </a>
+      <label class="upload-control design-only">
+        اختيار الشعار
+        <input class="upload-input" type="file" accept="image/*" data-upload="logo" aria-label="اختيار صورة الشعار">
+      </label>
+      <div class="game-list" data-game-list></div>
+    </aside>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
